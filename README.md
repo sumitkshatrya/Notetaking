@@ -1,73 +1,57 @@
-# Getting Started with Create React App
+# iNotebook — Note-taking App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+React and Express note-taking application with separate authentication and notes routes, MongoDB persistence, and React Context for notebook state.
 
-## Available Scripts
+## Project structure
 
-In the project directory, you can run:
+- `backend/` — Backend API
+- `public/` — Static assets
+- `src/` — Application source
 
-### `npm start`
+## Run locally
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Install Node.js and npm. Use the repository's existing lockfiles and configure any required services before starting.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+```bash
+git clone https://github.com/sumitkshatrya/Notetaking.git
+cd Notetaking
+```
+### backend
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+```bash
+cd backend
+npm install
+npm start
+```
+Run this component in its own terminal from the repository root.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Application
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+npm start
+```
+Available checks: `npm run build`, `npm run test`.
 
-### `npm run eject`
+The root `npm run both` script is also available for starting both processes after installing their dependencies.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Configuration
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Configure the local backend environment based on the service initialization and configuration modules. Use a development MongoDB database, a unique local signing secret where JWT is used, and sandbox credentials for third-party integrations. Do not copy production credentials into the project or commit local `.env` files.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Technology
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+`react` · `react-router-dom` · `express` · `mongoose` · `jsonwebtoken` · `react-scripts`
 
-## Learn More
+## Verification
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Register a disposable test account, log in, create a note, edit it and remove it. Confirm authorization before using real data.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The commands above are defined by the repository. Build and runtime results should be checked in the target environment before deployment.
 
-### Code Splitting
+## Maintenance
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# iNotebook" 
-"# iNotebook" 
-"# Inotebook" 
+Keep changes focused, document configuration requirements, and follow the [commit and review conventions](https://github.com/sumitkshatrya/sumitkshatrya/blob/main/CONTRIBUTING.md). Report reproducible bugs through the repository's issue tracker without including credentials or personal data.
